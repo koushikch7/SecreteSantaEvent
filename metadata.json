@@ -1,0 +1,6 @@
+{
+  "name": "Hearth & Pine — Corporate Secret Santa",
+  "description": "Self-hosted, Docker-ready corporate Secret Santa platform with email-free ACC invite codes, three-tier Admin/Organiser/Participant access, server-enforced reveal schedules, and metadata-masked anonymous live chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
